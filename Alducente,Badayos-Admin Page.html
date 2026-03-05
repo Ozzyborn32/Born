@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Violation Details</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Divinagracia,Borja-Admin DB.css">
+    <link rel="stylesheet" href="Alducente,Badayos-Admin Page.css">
+</head>
+<body>
+
+<!-- Sidebar (same as admin dashboard) -->
+<aside class="sidebar closed" id="sidebar">
+    <div class="ham-menu" id="ham-menu">
+        <span></span><span></span><span></span>
+    </div>
+    <div class="sidebar-content">
+        <div class="sidebar-header">
+            <h2>ADMIN <span class="gold-text">DASHBOARD</span></h2>
+        </div>
+        <nav class="sidebar-menu">
+            <a class="menu-item" href="Divinagracia,Borja-Admin DB.html">📋 VIOLATION HISTORY</a>
+        </nav>
+        <img src="LOGO.jpg" class="dashboard-logo" alt="ACT">
+        <a class="menu-item logout" onclick="logout()">🚪 LOG OUT</a>
+    </div>
+</aside>
+
+<div class="main-content" id="main-content">
+    <h1>VIOLATION RECORD</h1>
+
+    <div class="record-card" id="recordCard">
+        <div class="record-top">
+            <div class="record-photo">👤</div>
+            <div class="record-fields">
+                <div class="rec-row"><span class="rec-label">STUDENT ID:</span><span class="rec-val" id="r-id">—</span></div>
+                <div class="rec-row"><span class="rec-label">NAME:</span><span class="rec-val" id="r-name">—</span></div>
+                <div class="rec-row"><span class="rec-label">GRADE &amp; SECTION:</span><span class="rec-val" id="r-grade">—</span></div>
+                <div class="rec-row"><span class="rec-label">STRAND:</span><span class="rec-val" id="r-strand">—</span></div>
+            </div>
+        </div>
+        <hr style="border-color:rgba(255,255,255,0.3);margin:16px 0">
+        <div class="rec-row"><span class="rec-label">VIOLATION:</span><span class="rec-val" id="r-violation">—</span></div>
+        <div class="rec-row"><span class="rec-label">STUDENT REASON:</span><span class="rec-val" id="r-reason">—</span></div>
+        <div class="rec-row"><span class="rec-label">ISSUED BY:</span><span class="rec-val" id="r-issuedBy">—</span></div>
+        <div class="rec-row"><span class="rec-label">DATE ISSUED:</span><span class="rec-val" id="r-date">—</span></div>
+        <div class="rec-row"><span class="rec-label">STATUS:</span><span class="rec-val" id="r-status">—</span></div>
+
+        <div style="text-align:right;margin-top:20px">
+            <button class="view-btn" onclick="window.location.href='Divinagracia,Borja-Admin DB.html'">← BACK</button>
+        </div>
+    </div>
+</div>
+
+<script src="Alducente,Badayos-Admin Page.js"></script>
+</body>
+</html>
